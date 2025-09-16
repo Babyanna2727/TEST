@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<link crossorigin="" href="https://fonts.gstatic.com/" rel="preconnect"/>
+<link as="style" href="https://fonts.googleapis.com/css2?display=swap&amp;family=Inter%3Awght%40400%3B500%3B600%3B700%3B900&amp;family=JetBrains+Mono%3Awght%40400%3B500%3B700%3B900" onload="this.rel='stylesheet'" rel="stylesheet"/>
+<title>Stitch Design</title>
+<link href="data:image/x-icon;base64," rel="icon" type="image/x-icon"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<style type="text/tailwindcss">
+      :root {
+        --accent-color: #8A2BE2;}
+      body {
+        font-family: 'Inter', sans-serif;
+      }
+      .font-mono {
+        font-family: 'JetBrains Mono', monospace;
+      }
+    </style>
+</head>
+<body class="bg-[#0D0D1A]">
+<div class="relative flex min-h-screen w-full flex-col items-center justify-center bg-grid-white/[0.05] p-4" style='font-family: Inter, "Noto Sans", sans-serif;'>
+<div class="absolute inset-0 bg-gradient-to-t from-[#0D0D1A] to-transparent"></div>
+<div class="relative z-10 flex w-full max-w-5xl flex-col items-center gap-8">
+<div class="flex flex-col items-center gap-4 text-center">
+<h1 class="text-4xl font-bold tracking-tighter text-white sm:text-5xl">Pricing Plans</h1>
+<p class="max-w-xl text-lg text-gray-400">Choose the plan that's right for you. Unlock the full potential of AI-powered development.</p>
+</div>
+<div class="flex items-center gap-3">
+<span class="font-medium text-gray-300">Monthly</span>
+<label class="relative inline-flex cursor-pointer items-center">
+<input class="peer sr-only" type="checkbox" value=""/>
+<div class="peer h-7 w-12 rounded-full bg-gray-700 after:absolute after:left-1 after:top-1 after:h-5 after:w-5 after:rounded-full after:border after:border-gray-600 after:bg-gray-900 after:transition-all after:content-[''] peer-checked:bg-[var(--accent-color)] peer-checked:after:translate-x-full peer-checked:after:border-white peer-focus:outline-none peer-focus:ring-2 peer-focus:ring-purple-500"></div>
+</label>
+<span class="font-medium text-gray-300">Yearly</span>
+<span class="rounded-full bg-green-900/50 px-3 py-1 text-xs font-medium text-green-400">Save 20%</span>
+</div>
+<div class="grid w-full grid-cols-1 gap-6 md:grid-cols-3">
+<div class="flex flex-col gap-6 rounded-2xl border border-white/10 bg-white/5 p-6 shadow-2xl shadow-black/20 backdrop-blur-lg">
+<div class="flex flex-col gap-2">
+<h3 class="text-xl font-semibold text-white">Free</h3>
+<p class="text-4xl font-bold text-white font-mono">$0<span class="text-base font-medium text-gray-400">/mo</span></p>
+<p class="text-sm text-gray-400">For individuals and hobbyists.</p>
+</div>
+<a class="flex h-10 w-full items-center justify-center rounded-lg bg-gray-700/50 font-semibold text-white transition-colors hover:bg-gray-600/50" href="#">Get Started</a>
+<div class="h-px w-full bg-white/10"></div>
+<div class="flex flex-col gap-3">
+<div class="flex items-center gap-3 text-sm text-gray-300">
+<svg class="text-green-400" fill="none" height="20" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" width="20" xmlns="http://www.w3.org/2000/svg"><path d="M20 6 9 17l-5-5"></path></svg>
+                Basic Components
+              </div>
+<div class="flex items-center gap-3 text-sm text-gray-300">
+<svg class="text-green-400" fill="none" height="20" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" width="20" xmlns="http://www.w3.org/2000/svg"><path d="M20 6 9 17l-5-5"></path></svg>
+                Limited Exports
+              </div>
+<div class="flex items-center gap-3 text-sm text-gray-300">
+<svg class="text-green-400" fill="none" height="20" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" width="20" xmlns="http://www.w3.org/2000/svg"><path d="M20 6 9 17l-5-5"></path></svg>
+                Community Support
+              </div>
+</div>
+</div>
+<div class="relative flex flex-col gap-6 overflow-hidden rounded-2xl border-2 border-[var(--accent-color)] bg-white/5 p-6 shadow-2xl shadow-purple-900/40 backdrop-blur-lg">
+<div class="absolute right-0 top-0 rounded-bl-xl bg-[var(--accent-color)] px-4 py-1 text-xs font-semibold text-white">Most Popular</div>
+<div class="flex flex-col gap-2">
+<h3 class="text-xl font-semibold text-white">Pro</h3>
+<p class="text-4xl font-bold text-white font-mono">$19<span class="text-base font-medium text-gray-400">/mo</span></p>
+<p class="text-sm text-gray-400">For professional developers.</p>
+</div>
+<a class="flex h-10 w-full items-center justify-center rounded-lg bg-[var(--accent-color)] font-semibold text-white transition-opacity hover:opacity-90" href="#">Upgrade Now</a>
+<div class="h-px w-full bg-white/10"></div>
+<div class="flex flex-col gap-3">
+<div class="flex items-center gap-3 text-sm text-gray-300">
+<svg class="text-green-400" fill="none" height="20" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" width="20" xmlns="http://www.w3.org/2000/svg"><path d="M20 6 9 17l-5-5"></path></svg>
+                Full Export &amp; All Components
+              </div>
+<div class="flex items-center gap-3 text-sm text-gray-300">
+<svg class="text-green-400" fill="none" height="20" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" width="20" xmlns="http://www.w3.org/2000/svg"><path d="M20 6 9 17l-5-5"></path></svg>
+                Animations &amp; Interactions
+              </div>
+<div class="flex items-center gap-3 text-sm text-gray-300">
+<svg class="text-green-400" fill="none" height="20" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" width="20" xmlns="http://www.w3.org/2000/svg"><path d="M20 6 9 17l-5-5"></path></svg>
+                Priority Support
+              </div>
+</div>
+</div>
+<div class="flex flex-col gap-6 rounded-2xl border border-white/10 bg-white/5 p-6 shadow-2xl shadow-black/20 backdrop-blur-lg">
+<div class="flex flex-col gap-2">
+<h3 class="text-xl font-semibold text-white">Enterprise</h3>
+<p class="text-3xl font-bold text-white">Custom</p>
+<p class="text-sm text-gray-400">For large teams and organizations.</p>
+</div>
+<a class="flex h-10 w-full items-center justify-center rounded-lg bg-gray-700/50 font-semibold text-white transition-colors hover:bg-gray-600/50" href="#">Contact Sales</a>
+<div class="h-px w-full bg-white/10"></div>
+<div class="flex flex-col gap-3">
+<div class="flex items-center gap-3 text-sm text-gray-300">
+<svg class="text-green-400" fill="none" height="20" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" width="20" xmlns="http://www.w3.org/2000/svg"><path d="M20 6 9 17l-5-5"></path></svg>
+                Custom Solutions
+              </div>
+<div class="flex items-center gap-3 text-sm text-gray-300">
+<svg class="text-green-400" fill="none" height="20" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" width="20" xmlns="http://www.w3.org/2000/svg"><path d="M20 6 9 17l-5-5"></path></svg>
+                Dedicated Support &amp; SLA
+              </div>
+<div class="flex items-center gap-3 text-sm text-gray-300">
+<svg class="text-green-400" fill="none" height="20" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" width="20" xmlns="http://www.w3.org/2000/svg"><path d="M20 6 9 17l-5-5"></path></svg>
+                Scalable Pricing
+              </div>
+</div>
+</div>
+</div>
+</div>
+</div>
+
+</body></html>
